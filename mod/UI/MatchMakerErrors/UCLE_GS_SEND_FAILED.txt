@@ -1,0 +1,1 @@
+﻿Operacja zakończona niepowodzeniem. Nie można połączyć z usługą H5 Lobby <value=ServiceName>. Sprawdź połączenie internetowe. Kod błędu <value=ErrorCode>
