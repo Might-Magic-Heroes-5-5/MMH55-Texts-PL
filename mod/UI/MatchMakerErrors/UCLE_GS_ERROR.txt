@@ -1,0 +1,2 @@
+﻿Operacja nie powiodła się
+Usługa H5 Lobby <value=ServiceName> zwróciła błąd <value=ErrorCode>

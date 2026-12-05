@@ -1,6 +1,6 @@
 ﻿(dłonie)<br>
 +2 Atak (Jeśli założony)<br><br>
-Wzmacnia armię bohatera o rodzime stworzenia 4 poziomu na początku każdego tygodnia, pod warunkiem, że niektóre z nich są już obecne. Ilość zależy od Wiedzy bohatera W/3 (lub 1).
+Wzmacnia armię bohatera o rodzime stworzenia 4 poziomu na początku każdego tygodnia, pod warunkiem, że niektóre z nich są już obecne. Ich liczba zależy od Wiedzy bohatera W/3 (lub 1).
 <br><color=orange>Insygnia Legionu<br><color_default>
 Ofiaruj wszystkie 7 Insygniów Legionu na Ołtarzu Ofiarnym, aby otrzymać unikalną nagrodę.
 <br><color=yellow>Plecak<color_default><br>
