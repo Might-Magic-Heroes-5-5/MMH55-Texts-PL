@@ -1,0 +1,1 @@
+﻿<push><value=PlayerName><pop> rozłączył się z H5 Lobby. Jeśli grałeś na Kanale Rankingowym, końcowe statystyki tej gry nie będą przesłane na serwer.

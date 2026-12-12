@@ -1,0 +1,2 @@
+﻿MMH55_64.exe nie jest przeznaczony do generowania map. 
+Użyj MMH55_Utility_64.exe lub MMH55_Editor_64.exe, aby wygenerować mapę.

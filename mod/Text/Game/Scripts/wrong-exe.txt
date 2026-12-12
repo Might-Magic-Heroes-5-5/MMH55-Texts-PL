@@ -1,0 +1,14 @@
+﻿Witaj!
+
+Wygląda na to, że gra została uruchomiona z użyciem niewłaściwego pliku exe.
+To spowoduje problemy podczas gry, więc gra zostanie teraz zamknięta.
+Proszę używać plików exe zawartych w tym modzie:
+- MMH55_64.exe - do rozgrywki jedno- i wieloosobowej
+- MMH55_Utility_64.exe - do rozgrywki wieloosobowej LAN z graczami AI
+
+Jeśli chcesz zapisywać godziny Gog/Steam, sprawdź przewodnik instalacji:
+www.moddb.com/mods/might-magic-heroes-55/
+tutorials/mmh55-installation-upgrade
+
+Wasz,
+Zespół MMH55

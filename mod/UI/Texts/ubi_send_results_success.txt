@@ -1,0 +1,1 @@
+﻿Udało się przesłać wyniki gry do H5 Lobby

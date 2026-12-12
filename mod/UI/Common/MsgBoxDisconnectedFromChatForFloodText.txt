@@ -1,0 +1,1 @@
+﻿Rozłączono z chatem H5 Lobby z powodu zbyt dużej liczby wiadomości. Aby móc znów pisać w oknie chatu, należy rozłączyć się z H5 Lobby. Czy chcesz to zrobić teraz?

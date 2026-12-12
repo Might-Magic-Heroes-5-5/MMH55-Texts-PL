@@ -1,0 +1,1 @@
+﻿<body>Nie można połączyć z H5 Lobby. Kod błędu <value=ErrorCode>

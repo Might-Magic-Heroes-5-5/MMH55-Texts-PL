@@ -1,6 +1,6 @@
 ﻿+5% do umiejętności Nekromancji<br>
 -10% koszty Mrocznej Energii<br>
-Zapewnia przyjaznym jednostkom odporność na Rozkład<br><br><color=purple>
+Zaklęcie Rozkład zadaje przyjaznym jednostkom -50% obrażeń<br><br><color=purple>
 Objęcia Śmierci<color_default><br>
 +6 Siła Czarów (3/6)<br>
 +12 Siła Czarów (6/6)<br>

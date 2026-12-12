@@ -1,0 +1,1 @@
+﻿Rozłączono z serwerem H5 Lobby. Jeżeli grałeś na Kanale Rankingowym, statystyki końcowe nie będą przesłane na serwer. Po zakończeniu tej gry musisz przywrócić połączenie z serwerem H5 Lobby.
